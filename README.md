@@ -6,7 +6,7 @@
 <br/>
 
 <div align="center">
-    <strong>The awesome collection of 161+ Claude Code subagents across 10 categories.</strong>
+    <strong>The awesome collection of 166+ Claude Code subagents across 11 categories.</strong>
     <br />
     <br />
 </div>
@@ -27,6 +27,8 @@
 
 
 # Awesome Claude Code Subagents
+
+> This fork preserves the upstream VoltAgent collection and adds a dedicated systems and operating systems category. Upstream project: [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents).
 
 This repository serves as the definitive collection of Claude Code subagents, specialized AI assistants designed for specific development tasks.
 
@@ -350,6 +352,17 @@ Research, search, and analysis specialists.
 - [**project-idea-validator**](categories/10-research-analysis/project-idea-validator.md) - Brutal go/no-go product idea validator
 - [**data-researcher**](categories/10-research-analysis/data-researcher.md) - Data discovery and analysis expert
 - [**scientific-literature-researcher**](categories/10-research-analysis/scientific-literature-researcher.md) - Scientific paper search and evidence synthesis via [BGPT MCP](https://github.com/connerlambden/bgpt-mcp)
+
+### [11. Systems and Operating Systems](categories/11-systems-and-operating-systems/)
+**Plugin:** `voltagent-systems`
+
+Kernel, hardware, boot, and virtualization specialists for low-level software engineering.
+
+- [**bootloader-engineer**](categories/11-systems-and-operating-systems/bootloader-engineer.md) - UEFI, BIOS, U-Boot, and early-startup specialist
+- [**bsd-kernel-engineer**](categories/11-systems-and-operating-systems/bsd-kernel-engineer.md) - FreeBSD, OpenBSD, and NetBSD kernel specialist
+- [**device-driver-engineer**](categories/11-systems-and-operating-systems/device-driver-engineer.md) - Cross-platform hardware driver specialist
+- [**illumos-kernel-engineer**](categories/11-systems-and-operating-systems/illumos-kernel-engineer.md) - illumos kernel and DDI/DKI specialist
+- [**qemu-virtualization-engineer**](categories/11-systems-and-operating-systems/qemu-virtualization-engineer.md) - QEMU, KVM, and virtio specialist
 
 ## 🤖 Understanding Subagents
 
