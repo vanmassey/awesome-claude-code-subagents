@@ -351,6 +351,17 @@ Research, search, and analysis specialists.
 - [**data-researcher**](categories/10-research-analysis/data-researcher.md) - Data discovery and analysis expert
 - [**scientific-literature-researcher**](categories/10-research-analysis/scientific-literature-researcher.md) - Scientific paper search and evidence synthesis via [BGPT MCP](https://github.com/connerlambden/bgpt-mcp)
 
+### [11. Systems and Operating Systems](categories/11-systems-and-operating-systems/)
+**Plugin:** `voltagent-systems`
+
+Kernel, hardware, boot, and virtualization specialists for low-level software engineering.
+
+- [**bootloader-engineer**](categories/11-systems-and-operating-systems/bootloader-engineer.md) - UEFI, BIOS, U-Boot, and early-startup specialist
+- [**bsd-kernel-engineer**](categories/11-systems-and-operating-systems/bsd-kernel-engineer.md) - FreeBSD, OpenBSD, and NetBSD kernel specialist
+- [**device-driver-engineer**](categories/11-systems-and-operating-systems/device-driver-engineer.md) - Cross-platform hardware driver specialist
+- [**illumos-kernel-engineer**](categories/11-systems-and-operating-systems/illumos-kernel-engineer.md) - illumos kernel and DDI/DKI specialist
+- [**qemu-virtualization-engineer**](categories/11-systems-and-operating-systems/qemu-virtualization-engineer.md) - QEMU, KVM, and virtio specialist
+
 ## 🤖 Understanding Subagents
 
 Subagents are specialized AI assistants that enhance Claude Code's capabilities by providing task-specific expertise. They act as dedicated helpers that Claude Code can call upon when encountering particular types of work.
