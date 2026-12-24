@@ -6,7 +6,7 @@
 <br/>
 
 <div align="center">
-    <strong>The awesome collection of 161+ Claude Code subagents across 10 categories.</strong>
+    <strong>The awesome collection of 166+ Claude Code subagents across 11 categories.</strong>
     <br />
     <br />
 </div>
@@ -27,6 +27,8 @@
 
 
 # Awesome Claude Code Subagents
+
+> This fork preserves the upstream VoltAgent collection and adds a dedicated systems and operating systems category. Upstream project: [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents).
 
 This repository serves as the definitive collection of Claude Code subagents, specialized AI assistants designed for specific development tasks.
 
